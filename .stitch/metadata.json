@@ -1,0 +1,22 @@
+{
+  "name": "projects/9818267847899339958",
+  "projectId": "9818267847899339958",
+  "title": "VivenciasApp",
+  "visibility": "PRIVATE",
+  "createTime": "2026-07-03T00:00:00.000000Z",
+  "updateTime": "2026-07-03T00:00:00.000000Z",
+  "projectType": "PROJECT_DESIGN",
+  "origin": "STITCH",
+  "deviceType": "MOBILE",
+  "designTheme": {
+    "colorMode": "LIGHT",
+    "font": "INTER",
+    "roundness": "ROUND_TWELVE",
+    "customColor": "#208AEF",
+    "saturation": 3
+  },
+  "screens": {},
+  "metadata": {
+    "userRole": "OWNER"
+  }
+}

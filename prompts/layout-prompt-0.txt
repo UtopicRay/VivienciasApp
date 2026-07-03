@@ -1,0 +1,4 @@
+Usando la herramienta de google stitch del proyecto con id 9818267847899339958
+en el archivo de @src/app/tabs/layout.tsx crea la estructura de layout del proyecto.
+Para eso determina los colores y temas que se van a emplear a lo largo de la app.
+Igualmente emplea los iconos header empleado en el diseño.
