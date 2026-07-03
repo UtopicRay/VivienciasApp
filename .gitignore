@@ -273,4 +273,12 @@ Temporary Items
 .history
 .ionide
 
+# Windows reserved filenames
+nul
+CON
+PRN
+AUX
+COM0-9
+LPT0-9
+
 # End of https://www.toptal.com/developers/gitignore/api/visualstudiocode,reactnative
