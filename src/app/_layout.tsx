@@ -2,5 +2,12 @@ import { Stack } from "expo-router";
 import "../global.css";
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <Stack>
+      <Stack.Screen
+        name="(tabs)"
+        options={{ headerShadowVisible: false, headerShown: false }}
+      />
+    </Stack>
+  );
 }

@@ -1,0 +1,10 @@
+Emplea la herramienta de Google stitch para poder replicar el diseño 
+del proyecto con id 9818267847899339958 y el id screen de 25478eca5cc649eea8bb4b16b2ad4daa.
+Los cambios deben hacerse sobre el archivo de ./src/app/(tabs)/index.tsx.
+Debes guiarte 100% por el diseño que muestra pagina y respetar los colores y 
+reglas definidas en el ./stitch/DESING.md.
+
+Para la implementacion de los estilos emplea nativewind y crea una nueva rama para trabajar
+estos cambios.
+
+
