@@ -10,12 +10,21 @@
   "deviceType": "MOBILE",
   "designTheme": {
     "colorMode": "LIGHT",
-    "font": "INTER",
-    "roundness": "ROUND_TWELVE",
-    "customColor": "#208AEF",
-    "saturation": 3
+    "font": "LITERATA",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#d67d61",
+    "saturation": 2
   },
-  "screens": {},
+  "screens": {
+    "homepage": {
+      "id": "25478eca5cc649eea8bb4b16b2ad4daa",
+      "sourceScreen": "projects/9818267847899339958/screens/25478eca5cc649eea8bb4b16b2ad4daa",
+      "title": "Home - Entries List",
+      "width": 780,
+      "height": 2376,
+      "deviceType": "MOBILE"
+    }
+  },
   "metadata": {
     "userRole": "OWNER"
   }
