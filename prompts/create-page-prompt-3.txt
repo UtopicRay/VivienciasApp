@@ -1,0 +1,12 @@
+Emplea la herramienta de Google stitch para poder replicar el diseño 
+del proyecto con id 9818267847899339958 y el id screen de b38112d9ec0b4af780b66b5629c78dd4.
+Los cambios deben hacerse sobre el archivo de ./src/app/create.tsx.
+Debes guiarte 100% por el diseño que muestra pagina y respetar los colores y 
+reglas definidas en el ./.stitch/DESING.md.
+
+Siempre tienes que intentar conectarte con google stitch. Para eso puedes usar gcloud
+que esta instalado en mi terminal.
+Para la implementacion de los estilos emplea nativewind y crea una nueva rama para trabajar
+estos cambios.
+Antes de terminar debes pedir verificacion de mi parte y luego terminar con hacer el commit
+correspondiente

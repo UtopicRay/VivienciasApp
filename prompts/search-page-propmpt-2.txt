@@ -1,0 +1,11 @@
+Emplea la herramienta de Google stitch para poder replicar el diseño 
+del proyecto con id 9818267847899339958 y el id screen de 96e94eeea4a1492b926046a6e4f95dda.
+Los cambios deben hacerse sobre el archivo de ./src/app/(tabs)/search.tsx.
+Debes guiarte 100% por el diseño que muestra pagina y respetar los colores y 
+reglas definidas en el ./stitch/DESING.md.
+
+Siempre tienes que intentar conectarte con google stitch. 
+Para la implementacion de los estilos emplea nativewind y crea una nueva rama para trabajar
+estos cambios. Ten en cuenta que ya el header ya implentado en el layout.
+Antes de terminar debes pedir verificacion de mi parte y luego terminar con hacer el commit
+correspondiente

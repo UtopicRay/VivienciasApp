@@ -7,13 +7,46 @@ import {
   View,
   FlatList,
 } from "react-native";
+import { useLiveQuery } from "drizzle-orm/expo-sqlite";
+import { like, or } from "drizzle-orm";
+import { db } from "../../../db";
+import { entries } from "../../../db/schema";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import EmptyState from "@/components/empty-state";
 import { SEARCH_CATEGORIES } from "@/const";
+import JournalCard from "@/components/journal-card";
 
 export default function SearchScreen() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All Memories");
+
+  const { data } = useLiveQuery(
+    searchQuery.trim()
+      ? db
+          .select({
+            id: entries.id,
+            title: entries.title,
+            content: entries.content,
+            entryDate: entries.entryDate,
+          })
+          .from(entries)
+          .where(
+            or(
+              like(entries.title, `%${searchQuery}%`),
+              like(entries.content, `%${searchQuery}%`)
+            )
+          )
+          .orderBy(entries.entryDate)
+      : db
+          .select({
+            id: entries.id,
+            title: entries.title,
+            content: entries.content,
+            entryDate: entries.entryDate,
+          })
+          .from(entries)
+          .orderBy(entries.entryDate)
+  );
 
   return (
     <View className="flex-1 bg-surface">
@@ -102,13 +135,28 @@ export default function SearchScreen() {
           />
         </View>
 
-        {/* Empty State */}
-        <EmptyState
-          onClearFilters={() => {
-            setSearchQuery("");
-            setSelectedCategory("All Memories");
-          }}
-        />
+        {/* Search Results */}
+        {data && data.length > 0 ? (
+          <View className="px-6 gap-4">
+            {data.map((entry) => (
+              <JournalCard
+                key={entry.id}
+                date={entry.entryDate}
+                title={entry.title}
+                excerpt={entry.content.slice(0, 120) + (entry.content.length > 120 ? "..." : "")}
+                tags={[]}
+                image=""
+              />
+            ))}
+          </View>
+        ) : (
+          <EmptyState
+            onClearFilters={() => {
+              setSearchQuery("");
+              setSelectedCategory("All Memories");
+            }}
+          />
+        )}
       </ScrollView>
     </View>
   );
