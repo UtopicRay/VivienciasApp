@@ -1,3 +1,12 @@
+export const SEARCH_CATEGORIES = [
+  "All Memories",
+  "Travel",
+  "Reflections",
+  "Nature",
+  "Discovery",
+  "Season",
+];
+
 export const journalEntries = [
   {
     id: "1",
